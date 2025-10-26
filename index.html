@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Global Color Button</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <h1>Global Color Button</h1>
+    <div class="button-area">
+      <button id="mainButton" class="big-btn">Click me</button>
+      <button id="resetButton" class="reset-btn">Reset</button>
+    </div>
+    <p id="colorCode">Current color: <span id="colorText">white</span></p>
+    <p class="note">Clicking changes the shared shadow color for everyone in realtime.</p>
+  </main>
+
+  <!-- Firebase v11 modular (ES modules). Works on GitHub Pages (served via HTTPS). -->
+  <script type="module" src="script.js"></script>
+</body>
+</html>
